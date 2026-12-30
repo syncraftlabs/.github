@@ -1,0 +1,54 @@
+name: Bug Report
+description: Report a reproducible bug in a Syncraft Labs package
+labels: ["bug", "triage"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Package & Version
+      placeholder: "@syncraft-labs/core@0.8.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: framework
+    attributes:
+      label: Framework / Runtime
+      options:
+        - Vanilla TypeScript / JavaScript
+        - React
+        - Vue 3
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser & OS
+      placeholder: "Chrome 132 on Windows 11 / Safari 18 on iOS"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the actual behavior vs. expected behavior.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal Reproduction
+      description: Paste code snippet or link to a minimal repo / StackBlitz.
+      render: ts
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error Logs / Stack Trace
+      render: shell

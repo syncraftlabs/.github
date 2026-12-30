@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: GitHub Discussions (Q&A & Architecture)
+    url: https://github.com/orgs/syncraft-labs/discussions
+    about: Ask usage questions, share feedback, or discuss local-first patterns.
+  - name: Security Vulnerability
+    url: https://github.com/syncraft-labs/.github/blob/main/SECURITY.md
+    about: Report security issues privately instead of opening a public issue.

@@ -17,12 +17,13 @@ Only the latest minor release line receives security patches.
 
 Use GitHub's Private Vulnerability Reporting feature on the affected repository:
 
-- Go to the repository's **Security** tab and click **Report a vulnerability** (`https://github.com/syncraft-labs/syncraft-labs/security/advisories/new`).
+- Open the repository's **Security** tab and click **Report a vulnerability**:
+  https://github.com/syncraftlabs/syncraft-labs/security/advisories/new
 
 Please include:
 1. Affected package and version.
 2. Clear reproduction steps or a minimal proof of concept.
-3. Potential impact (e.g., plaintext leak, key handling flaw, outbox tampering, XSS/storage vector).
+3. Potential impact (plaintext leak, key handling flaw, outbox tampering, or storage vector).
 
 ## Response Timeline
 

@@ -5,7 +5,7 @@ Thanks for taking the time to contribute.
 ## Before Opening a Pull Request
 
 - **Bug fixes:** Open or reference an existing issue with a minimal reproduction.
-- **New features or API changes:** Start a thread in [GitHub Discussions](https://github.com/orgs/syncraft-labs/discussions) first to align on scope and keep bundle size minimal.
+- **New features or API changes:** Start a thread in [GitHub Discussions](https://github.com/orgs/syncraftlabs/discussions) first to align on scope and keep bundle size minimal.
 
 ## Local Workflow
 

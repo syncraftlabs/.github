@@ -9,7 +9,7 @@ Local-first state synchronization for TypeScript, React, and Vue. Built for offl
 
 | Package | Description | Release |
 | :--- | :--- | :--- |
-| [**`@syncraft-labs/core`**](https://github.com/syncraftlabs/syncraft-labs) | Zero-dependency local-first sync engine for TypeScript, React, and Vue. | `v0.8.x` |
+| [**`@syncraft-labs/core`**](https://github.com/syncraftlabs/syncraft-labs) | Zero-dependency local-first sync engine for TypeScript, React, and Vue. | `v0.9.x` |
 
 ### Why Syncraft
 
